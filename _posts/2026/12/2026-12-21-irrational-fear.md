@@ -12,11 +12,7 @@ There really is no middle ground. It's how my mind works at times. Either I'm
 doing things right or I'm failing miserably at life and work and there is no
 coming back from it. Oh! Yes that's when irrational fear[^if] comes in.
 
-[^if]: An irrational fear is an intense, unrealistic fear response directed at
-an object, situation, or activity that poses little or no actual danger. When
-severe and persistent, it is classified clinically as a phobia, causing extreme
-distress and physical anxiety symptoms even though the person is objectively
-safe.
+[^if]: An irrational fear is an intense, unrealistic fear response directed at an object, situation, or activity that poses little or no actual danger. When severe and persistent, it is classified clinically as a phobia, causing extreme distress and physical anxiety symptoms even though the person is objectively safe.
 
 I could be doing nothing wrong and yet it feels like I'm a failure. Like my life
 is ending and everything is over. I don't know where these ways of thinking come
@@ -27,10 +23,7 @@ Then there are the intrusive thoughts[^it] that come from time to time clouding
 my judgment. To be honest, I could do without most of them. But if you want to
 walk in my shoes these are the things I deal with.
 
-[^it]: Intrusive thoughts are unwanted, involuntary ideas, images, or impulses
-that pop into your mind. They often clash with your personal values, feeling
-shocking or disturbing. They are completely normal, but can cause distress,
-anxiety, or relate to conditions like obsessive-compulsive disorder (OCD).
+[^it]: Intrusive thoughts are unwanted, involuntary ideas, images, or impulses that pop into your mind. They often clash with your personal values, feeling shocking or disturbing. They are completely normal, but can cause distress, anxiety, or relate to conditions like obsessive-compulsive disorder (OCD).
 
 But I'm on medication so that should help with all this right? Well yes and no.
 Medication can only take you so far. I do believe that the medication can make
